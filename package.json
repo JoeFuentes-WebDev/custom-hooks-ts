@@ -1,0 +1,23 @@
+{
+  "name": "custom-hooks-ts",
+  "version": "1.0.0",
+  "description": "Production-grade React hooks in TypeScript — useFetch, useDebounce, useLocalStorage, usePrevious, useIntersectionObserver",
+  "main": "src/index.ts",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": ["react", "hooks", "typescript"],
+  "peerDependencies": {
+    "react": ">=17.0.0"
+  },
+  "devDependencies": {
+    "@testing-library/react": "^14.0.0",
+    "@testing-library/react-hooks": "^8.0.1",
+    "@types/react": "^18.0.0",
+    "jest": "^29.0.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "ts-jest": "^29.0.0",
+    "typescript": "^5.0.0"
+  }
+}
